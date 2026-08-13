@@ -1,0 +1,4 @@
+node_modules/
+coverage/
+.animattable/config.local.json
+.animattable/review/

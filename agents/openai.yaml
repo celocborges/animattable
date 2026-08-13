@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animattable"
+  short_description: "Motion web intencional, acessível e performático"
+  default_prompt: "Use $animattable para planejar e implementar uma transição acessível nesta interface."

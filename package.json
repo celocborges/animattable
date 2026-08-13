@@ -1,0 +1,26 @@
+{
+  "name": "animattable",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Motion web intencional, acessível e performático para agentes de programação.",
+  "type": "module",
+  "bin": {
+    "animattable": "./bin/animattable.mjs"
+  },
+  "files": [
+    "SKILL.md",
+    "agents",
+    "providers",
+    "reference",
+    "scripts",
+    "bin"
+  ],
+  "scripts": {
+    "test": "node --test tests/structural/skill-contract.test.mjs tests/structural/direct-motion.test.mjs tests/structural/storyboard-motion.test.mjs tests/structural/prepare-animation.test.mjs tests/structural/prepare-scroll-motion.test.mjs tests/structural/prepare-transition.test.mjs tests/structural/prepare-micro-interaction.test.mjs tests/structural/audit-motion.test.mjs tests/structural/plan-motion-optimization.test.mjs tests/structural/plan-reduced-motion.test.mjs tests/structural/review-motion-polish.test.mjs tests/structural/doctor-motion.test.mjs tests/structural/plan-motion-hooks.test.mjs tests/structural/cli-install.test.mjs tests/structural/provider-adapters.test.mjs tests/structural/motion-references.test.mjs tests/structural/safe-update.test.mjs tests/behavioral/command-workflows.test.mjs",
+    "cli": "node bin/animattable.mjs",
+    "validate": "node scripts/validate-structure.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

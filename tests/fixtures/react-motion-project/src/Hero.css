@@ -1,0 +1,11 @@
+.hero {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 300ms cubic-bezier(.2,.8,.2,1);
+  animation: drift 4s infinite;
+  animation-delay: 200ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero { animation: none; transform: none; opacity: 1; }
+}
